@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="202" viewBox="0 0 980 202" role="img" aria-labelledby="title desc">
+<title id="title">Jaffa Gate in afternoon light</title><desc id="desc">An animated illustration inspired by the historic clock tower, limestone walls, and domed roofs in the Jaffa Gate photograph.</desc>
+<defs>
+  <linearGradient id="sky" x2=".85" y2=".9"><stop stop-color="#fbedd1"/><stop offset=".52" stop-color="#f5d899"/><stop offset="1" stop-color="#e3ac65"/></linearGradient>
+  <linearGradient id="stone" x2=".85" y2="1"><stop stop-color="#dbc190"/><stop offset="1" stop-color="#bb9160"/></linearGradient>
+  <pattern id="grain" patternUnits="userSpaceOnUse" width="7" height="7"><path d="M1 1h.8M5 5h.5" stroke="#6c431e" opacity=".17" stroke-width=".65"/></pattern>
+  <clipPath id="frame"><rect x="2" y="2" width="976" height="198" rx="8"/></clipPath>
+</defs>
+<style>
+.clouds{animation: wind 28s ease-in-out infinite alternate}
+.birds{animation: glide 17s ease-in-out infinite alternate}
+.hand{transform-origin:527px 57px;animation: clock 120s linear infinite}
+.sun{animation: daylight 18s ease-in-out infinite alternate}
+@keyframes wind{to{transform:translateX(31px)}}
+@keyframes glide{to{transform:translate(45px,-10px)}}
+@keyframes clock{to{transform:rotate(360deg)}}
+@keyframes daylight{to{transform:translate(5px,-5px)}}
+@media(prefers-reduced-motion:reduce){.clouds,.birds,.hand,.sun{animation:none}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="980" height="202" fill="url(#sky)"/>
+<g class="sun"><circle cx="218" cy="81" r="43" fill="#fff2c6"/><circle cx="218" cy="81" r="48" fill="none" stroke="#fff0bd" stroke-width="1.2"/></g>
+<g class="clouds" fill="none" stroke="#fff4d6" stroke-width="2" stroke-linecap="round"><path d="M61 42h87 M73 46h47.85"/><path d="M218 27h61 M230 31h33.550000000000004"/><path d="M395 86h55 M407 90h30.250000000000004"/><path d="M745 38h98 M757 42h53.900000000000006"/><path d="M860 70h54 M872 74h29.700000000000003"/></g>
+<g class="birds" fill="none" stroke="#775332" stroke-width="1.8" stroke-linecap="round"><path d="M320 62q5-1 8 4 3-5 8-6M342 54q3-1 6 3 2-4 6-5M313 73q3-1 6 2 2-4 6-4"/></g>
+<path d="M0 126Q110 96 194 125T377 117Q452 91 531 109T712 103Q816 82 980 104V202H0Z" fill="#cda877"/>
+<path d="M0 146Q80 123 159 140T340 131Q442 106 542 129T716 118Q841 115 980 126V202H0Z" fill="#ba9366"/>
+<g fill="#ab875d"><path d="M0 175V137h60v38z"/><path d="M56 175V132h39v43z"/><path d="M113 175V129h74v46z"/><path d="M185 175V137h45v38z"/><path d="M234 175V118h36v57z"/><path d="M268 175V126h60v49z"/><path d="M327 175V113h41v62z"/><path d="M367 175V125h40v50z"/><path d="M425 175V117h56v58z"/><path d="M483 175V133h54v42z"/><path d="M557 175V129h70v46z"/><path d="M631 175V115h48v60z"/><path d="M679 175V128h66v47z"/><path d="M742 175V113h56v62z"/><path d="M799 175V119h52v56z"/><path d="M852 175V125h75v50z"/><path d="M922 175V105h69v70z"/></g>
+<!-- Low stone buildings behind the tower -->
+<g stroke="#63452e" stroke-width="1.2" fill="url(#stone)">
+<path d="M0 137h115v54H0zM115 149h77v42h-77zM192 132h103v59H192zM295 156h80v35h-80zM375 140h90v51h-90zM545 126h81v65h-81zM626 144h83v47h-83z"/>
+<path d="M175 133h131v4H175zM374 138h93v4h-93zM542 124h87v4h-87z" fill="#886543"/>
+</g><g fill="#6e5037"><path d="M8 159v-8q3.0 -6 6 0v8z"/><path d="M23 159v-8q3.0 -6 6 0v8z"/><path d="M38 159v-8q3.0 -6 6 0v8z"/><path d="M53 159v-8q3.0 -6 6 0v8z"/><path d="M68 159v-8q3.0 -6 6 0v8z"/><path d="M83 159v-8q3.0 -6 6 0v8z"/><path d="M98 159v-8q3.0 -6 6 0v8z"/><path d="M126 169v-8q3.0 -6 6 0v8z"/><path d="M141 169v-8q3.0 -6 6 0v8z"/><path d="M156 169v-8q3.0 -6 6 0v8z"/><path d="M171 169v-8q3.0 -6 6 0v8z"/><path d="M202 154v-8q3.0 -6 6 0v8z"/><path d="M217 154v-8q3.0 -6 6 0v8z"/><path d="M232 154v-8q3.0 -6 6 0v8z"/><path d="M247 154v-8q3.0 -6 6 0v8z"/><path d="M262 154v-8q3.0 -6 6 0v8z"/><path d="M277 154v-8q3.0 -6 6 0v8z"/><path d="M306 175v-8q3.0 -6 6 0v8z"/><path d="M322 175v-8q3.0 -6 6 0v8z"/><path d="M338 175v-8q3.0 -6 6 0v8z"/><path d="M354 175v-8q3.0 -6 6 0v8z"/><path d="M386 162v-8q3.0 -6 6 0v8z"/><path d="M401 162v-8q3.0 -6 6 0v8z"/><path d="M416 162v-8q3.0 -6 6 0v8z"/><path d="M431 162v-8q3.0 -6 6 0v8z"/><path d="M446 162v-8q3.0 -6 6 0v8z"/><path d="M557 146v-8q3.0 -6 6 0v8z"/><path d="M571 146v-8q3.0 -6 6 0v8z"/><path d="M585 146v-8q3.0 -6 6 0v8z"/><path d="M599 146v-8q3.0 -6 6 0v8z"/><path d="M613 146v-8q3.0 -6 6 0v8z"/><path d="M637 164v-8q3.0 -6 6 0v8z"/><path d="M651 164v-8q3.0 -6 6 0v8z"/><path d="M665 164v-8q3.0 -6 6 0v8z"/><path d="M679 164v-8q3.0 -6 6 0v8z"/><path d="M693 164v-8q3.0 -6 6 0v8z"/></g>
+<!-- Clock tower, lantern, and masonry base -->
+<path d="M495 181l6-86 6-4 2-17-3-3 1-23 4-5 1-13 8-7 3-7h7l3 7 8 7 1 13 4 5 1 23-3 3 2 17 5 4 6 86z" fill="url(#stone)" stroke="#553c29" stroke-width="1.6"/>
+<path d="M534 29l6 3 2 12 4 5 1 21-5 5 2 16 5 4 6 83h-13l-7-83z" fill="#916c45"/>
+<path d="M526 18v-11m-3 9h7" fill="none" stroke="#60432b" stroke-width="1.6"/>
+<path d="M513 42v-9q2-4 4 0v9zm8 0v-10q2-5 4 0v10zm8 0v-10q2-5 4 0v10z" fill="#604833"/>
+<path d="M506 45h38M506 72h39M501 94h48M500 99h50M506 151h34" fill="none" stroke="#715131" stroke-width="2"/>
+<circle cx="527" cy="57" r="9" fill="#f9e6b6" stroke="#5d422e" stroke-width="2"/><g stroke="#553b28" stroke-width=".9"><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(0)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(30)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(60)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(90)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(120)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(150)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(180)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(210)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(240)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(270)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(300)"/><path d="M0 -6.8v1.3" transform="translate(527 57) rotate(330)"/></g><path d="M527 57l-3-2" stroke="#382b22" stroke-width="1.25"/><path class="hand" d="M527 57v-5" stroke="#382b22" stroke-width="1.2"/>
+<path d="M515 137v-25q4-8 8 0v25zM528 137v-25q3-7 6 0v25z" fill="#77573a"/>
+<g fill="#a27d52" stroke="#60432e" stroke-width="1"><path d="M0 160h98v32H0zM100 172h100v21H100zM455 161h103v31H455z"/><rect x="0" y="154" width="8.7" height="9"/><rect x="15" y="154" width="8.7" height="9"/><rect x="30" y="154" width="8.7" height="9"/><rect x="45" y="154" width="8.7" height="9"/><rect x="60" y="154" width="8.7" height="9"/><rect x="75" y="154" width="8.7" height="9"/><rect x="90" y="154" width="8.7" height="9"/><rect x="455" y="155" width="8.7" height="9"/><rect x="470" y="155" width="8.7" height="9"/><rect x="485" y="155" width="8.7" height="9"/><rect x="500" y="155" width="8.7" height="9"/><rect x="515" y="155" width="8.7" height="9"/><rect x="530" y="155" width="8.7" height="9"/><rect x="545" y="155" width="8.7" height="9"/></g>
+<!-- Gate wall and deep arched passage -->
+<path d="M705 156h57v-44h47v-11h125V80h46v122H705z" fill="url(#stone)" stroke="#61452f" stroke-width="1.5"/>
+<g fill="#b28b5c"><rect x="760" y="105" width="9.28" height="9"/><rect x="776" y="105" width="9.28" height="9"/><rect x="792" y="105" width="9.28" height="9"/><rect x="812" y="94" width="8.7" height="9"/><rect x="827" y="94" width="8.7" height="9"/><rect x="842" y="94" width="8.7" height="9"/><rect x="857" y="94" width="8.7" height="9"/><rect x="872" y="94" width="8.7" height="9"/><rect x="887" y="94" width="8.7" height="9"/><rect x="902" y="94" width="8.7" height="9"/><rect x="917" y="94" width="8.7" height="9"/><rect x="935" y="73" width="9.28" height="9"/><rect x="951" y="73" width="9.28" height="9"/><rect x="967" y="73" width="9.28" height="9"/></g>
+<path d="M810 112h121 M818 112v7 M847 112v7 M876 112v7 M905 112v7 M810 120h121 M831 120v7 M860 120v7 M889 120v7 M918 120v7 M810 128h121 M818 128v7 M847 128v7 M876 128v7 M905 128v7 M810 136h121 M831 136v7 M860 136v7 M889 136v7 M918 136v7 M810 144h121 M818 144v7 M847 144v7 M876 144v7 M905 144v7 M810 152h121 M831 152v7 M860 152v7 M889 152v7 M918 152v7 M810 160h121 M818 160v7 M847 160v7 M876 160v7 M905 160v7 M810 168h121 M831 168v7 M860 168v7 M889 168v7 M918 168v7 M810 176h121 M818 176v7 M847 176v7 M876 176v7 M905 176v7" fill="none" stroke="#432d21" stroke-width=".6" opacity=".32"/><path d="M937 91h43 M945 91v7 M974 91v7 M937 99h43 M958 99v7 M937 107h43 M945 107v7 M974 107v7 M937 115h43 M958 115v7 M937 123h43 M945 123v7 M974 123v7 M937 131h43 M958 131v7 M937 139h43 M945 139v7 M974 139v7 M937 147h43 M958 147v7 M937 155h43 M945 155v7 M974 155v7 M937 163h43 M958 163v7 M937 171h43 M945 171v7 M974 171v7 M937 179h43 M958 179v7" fill="none" stroke="#432d21" stroke-width=".6" opacity=".32"/>
+<path d="M829 190v-31q0-23 25-35 25 12 25 35v31" fill="#b08a5e" stroke="#755434" stroke-width="2"/>
+<path d="M837 190v-31q0-17 17-26 17 9 17 26v31z" fill="#523a29"/><path d="M848 190v-26q0-12 9-19 9 8 9 19v26" fill="#332a24"/>
+<path d="M673 169h54v21h-54z" fill="#ad8759"/><path d="M671 169q3-21 29-26 24 6 28 26Z" fill="#e6c994" stroke="#836241"/>
+<path d="M0 187q165-4 289 0t239 0q140-6 271 1t181-4v18H0z" fill="#815c3d"/>
+<path d="M0 194q160-5 326 0t319-1 335 1" fill="none" stroke="#c9a675" stroke-width="1.3"/>
+<rect width="980" height="202" fill="url(#grain)"/>
+</g></svg>

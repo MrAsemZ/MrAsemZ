@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="46" viewBox="0 0 222 46" role="img" aria-label="Explore my portfolio">
+<style>.tint{animation: glow 7s ease-in-out 0s infinite}.arrow{animation: nudge 4s ease-in-out 0s infinite}
+@keyframes glow{0%,65%,100%{opacity:0}25%{opacity:.18}}@keyframes nudge{0%,60%,100%{transform:translateX(0)}30%{transform:translateX(3px)}}
+@media(prefers-reduced-motion:reduce){.tint,.arrow{animation:none}}</style>
+<rect x="1" y="2" width="220" height="42" rx="8" fill="#533725" stroke="#77553a"/>
+<rect class="tint" x="2" y="3" width="218" height="40" rx="7" fill="#e5b96d" opacity="0"/>
+<text x="16" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#fff2d6">Explore my portfolio</text>
+<path class="arrow" d="M189 28l10-10m-8 0h8v8" stroke="#fff2d6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

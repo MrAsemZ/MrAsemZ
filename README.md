@@ -2,13 +2,14 @@
 
 **Full-stack developer · Amman, Jordan**
 
-I'm a software engineering graduate and a full-stack development intern at **Orange Jordan’s Coding Academy**. I'm building Rasin for freelancers who want to review their bank transactions before those transactions affect their books. My team projects have taken me from airline reservations to checkout for a gaming store.
-
 <p>
-  <a href="https://mrasemz.github.io/Asem_AlZaghal_Portfolio/"><img src="https://img.shields.io/badge/Explore%20my%20portfolio-684125?style=for-the-badge" height="36" alt="Explore my portfolio" title="Explore my portfolio" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/asem-al-zaghal/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-885326?style=for-the-badge" height="36" alt="Connect on LinkedIn" title="Connect on LinkedIn" /></a>
+  <a href="https://mrasemz.github.io/Asem_AlZaghal_Portfolio/"><img src="profile-art/portfolio.svg" width="200" alt="Explore my portfolio" title="Explore my portfolio" /></a>
+  <a href="https://www.linkedin.com/in/asem-al-zaghal/"><img src="profile-art/linkedin.svg" width="203" alt="Connect on LinkedIn" title="Connect on LinkedIn" /></a>
 </p>
+
+<img src="profile-art/jaffa-gate.svg" width="100%" alt="Jaffa Gate in warm afternoon light, with birds in flight and a moving clock hand" />
+
+I'm a software engineering graduate and a full-stack development intern at **Orange Jordan’s Coding Academy**. I'm building Rasin for freelancers who want to review their bank transactions before those transactions affect their books. My team projects have taken me from airline reservations to checkout for a gaming store.
 
 ## Featured projects
 
