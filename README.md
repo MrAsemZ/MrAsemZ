@@ -13,19 +13,19 @@ I'm a software engineering graduate and a full-stack development intern at **Ora
 
 ## Featured projects
 
-### [Rasin](https://github.com/MrAsemZ/Masterpiece-Project)
+<a href="https://github.com/MrAsemZ/Masterpiece-Project"><img src="profile-art/rasin.svg" width="620" alt="Rasin · Founder project · Open GitHub repository" /></a>
 
 **Bookkeeping and federal tax estimation for U.S. freelancers and small businesses** · Laravel, React, TypeScript, MySQL
 
 I built registration and login and designed a CSV review flow that applies merchant rules before asking Claude to suggest a category. Feedback from four communities and a review of three competing products helped me define the first release.
 
-### [Yalla Nteer](https://github.com/MrAsemZ/Yalla-Nteer)
+<a href="https://github.com/MrAsemZ/Yalla-Nteer"><img src="profile-art/yalla.svg" width="620" alt="Yalla Nteer · Team project · Open GitHub repository" /></a>
 
 **Team flight reservation platform** · Laravel, Blade, MySQL, Stripe, Gemini
 
 I contributed to traveler and airline authentication, Stripe checkout, and Gemini-powered passport image extraction.
 
-### [LootLab](https://github.com/MrAsemZ/LootLab)
+<a href="https://github.com/MrAsemZ/LootLab"><img src="profile-art/lootlab.svg" width="620" alt="LootLab · Team project · Open GitHub repository" /></a>
 
 **Team gaming storefront** · PHP, MySQL, Bootstrap, Stripe
 
