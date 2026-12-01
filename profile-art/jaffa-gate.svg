@@ -49,4 +49,4 @@
 <path d="M0 187q165-4 289 0t239 0q140-6 271 1t181-4v18H0z" fill="#815c3d"/>
 <path d="M0 194q160-5 326 0t319-1 335 1" fill="none" stroke="#c9a675" stroke-width="1.3"/>
 <rect width="980" height="202" fill="url(#grain)"/>
-</g></svg>
+</g><rect x="1" y="1" width="978" height="200" fill="none" stroke="#976C43" stroke-width="2"/></svg>
