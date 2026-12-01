@@ -36,50 +36,50 @@ I worked on guest carts, promo codes, and checkout with Stripe and cash on deliv
 ### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react&amp;theme=light" width="48" height="48" alt="React" title="React" />
-  <img src="https://skillicons.dev/icons?i=js&amp;theme=light" width="48" height="48" alt="JavaScript" title="JavaScript" />
-  <img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_blade.svg" width="48" height="48" alt="Laravel Blade" title="Laravel Blade" />
-  <img src="https://skillicons.dev/icons?i=ts&amp;theme=light" width="48" height="48" alt="TypeScript" title="TypeScript" />
-  <img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=light" width="48" height="48" alt="Bootstrap" title="Bootstrap" />
-  <img src="https://skillicons.dev/icons?i=html&amp;theme=light" width="48" height="48" alt="HTML" title="HTML" />
-  <img src="https://skillicons.dev/icons?i=css&amp;theme=light" width="48" height="48" alt="CSS" title="CSS" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/react.svg" width="42" height="42" alt="React" title="React" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/javascript.svg" width="42" height="42" alt="JavaScript" title="JavaScript" />
+  <img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_blade.svg" width="42" height="42" alt="Laravel Blade" title="Laravel Blade" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/typescript.svg" width="42" height="42" alt="TypeScript" title="TypeScript" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/sass.svg" width="42" height="42" alt="Bootstrap" title="Bootstrap" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/html.svg" width="42" height="42" alt="HTML" title="HTML" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/css.svg" width="42" height="42" alt="CSS" title="CSS" />
 </p>
 
 ### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel&amp;theme=light" width="48" height="48" alt="Laravel" title="Laravel" />
-  <img src="https://skillicons.dev/icons?i=php&amp;theme=light" width="48" height="48" alt="PHP" title="PHP" />
-  <img src="https://skillicons.dev/icons?i=java&amp;theme=light" width="48" height="48" alt="Java" title="Java" />
-  <img src="https://skillicons.dev/icons?i=mysql&amp;theme=light" width="48" height="48" alt="MySQL" title="MySQL" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/laravel.svg" width="42" height="42" alt="Laravel" title="Laravel" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/php.svg" width="42" height="42" alt="PHP" title="PHP" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/java.svg" width="42" height="42" alt="Java" title="Java" />
+  <img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_mysql.svg" width="42" height="42" alt="MySQL" title="MySQL" />
 </p>
 
 ### Development and design tools
 
 <p>
-  <img src="https://img.shields.io/badge/Git-B43B24?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Postman-B94521?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Figma-6B42BB?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/git.svg" width="42" height="42" alt="Git" title="Git" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/folder-github.svg" width="42" height="42" alt="GitHub" title="GitHub" />
+  <img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_postman.svg" width="42" height="42" alt="Postman" title="Postman" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/figma.svg" width="42" height="42" alt="Figma" title="Figma" />
 </p>
 
 ### APIs and integrations
 
 <p>
-  <img src="https://img.shields.io/badge/Stripe-5548D5?style=for-the-badge&amp;logo=stripe&amp;logoColor=white" alt="Stripe" />
-  <img src="https://img.shields.io/badge/Google%20Gemini%20API-3553B7?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini API" />
-  <img src="https://img.shields.io/badge/Claude%20API-91492F?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude API" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/http.svg" width="42" height="42" alt="Stripe" title="Stripe" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/gemini-ai.svg" width="42" height="42" alt="Google Gemini API" title="Google Gemini API" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/claude.svg" width="42" height="42" alt="Claude API" title="Claude API" />
 </p>
 
 ### AI tools
 
 <p>
-  <img src="https://img.shields.io/badge/Claude-91492F?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Claude%20Code-A44A2E?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude Code" />
-  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/ChatGPT.svg" width="30" height="30" alt="ChatGPT" title="ChatGPT" />
-  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/Codex.svg" width="30" height="30" alt="Codex" title="Codex" />
-  <img src="https://img.shields.io/badge/Ollama-252A34?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-4B449C?style=for-the-badge&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/claude.svg" width="42" height="42" alt="Claude" title="Claude" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/claude.svg" width="42" height="42" alt="Claude Code" title="Claude Code" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/prompt.svg" width="42" height="42" alt="ChatGPT" title="ChatGPT" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/agent.svg" width="42" height="42" alt="Codex" title="Codex" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/robot.svg" width="42" height="42" alt="Ollama" title="Ollama" />
+  <img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/main/icons/copilot.svg" width="42" height="42" alt="GitHub Copilot" title="GitHub Copilot" />
 </p>
 
 ## GitHub activity
