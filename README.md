@@ -33,7 +33,7 @@ I worked on guest carts, promo codes, and checkout with Stripe and cash on deliv
 
 ## Tech stack and tools
 
-### Frontend
+### <img src="profile-art/stack-frontend.svg" width="420" alt="Frontend" />
 
 <p>
   <img src="https://skillicons.dev/icons?i=react&amp;theme=light" width="36" height="36" alt="React" title="React" />
@@ -45,7 +45,7 @@ I worked on guest carts, promo codes, and checkout with Stripe and cash on deliv
   <img src="https://skillicons.dev/icons?i=css&amp;theme=light" width="36" height="36" alt="CSS" title="CSS" />
 </p>
 
-### Backend
+### <img src="profile-art/stack-backend.svg" width="420" alt="Backend" />
 
 <p>
   <img src="https://skillicons.dev/icons?i=laravel&amp;theme=light" width="36" height="36" alt="Laravel" title="Laravel" />
@@ -54,7 +54,7 @@ I worked on guest carts, promo codes, and checkout with Stripe and cash on deliv
   <img src="https://skillicons.dev/icons?i=mysql&amp;theme=light" width="36" height="36" alt="MySQL" title="MySQL" />
 </p>
 
-### Development and design
+### <img src="profile-art/stack-development-and-design.svg" width="420" alt="Development and design" />
 
 <p>
   <img src="https://skillicons.dev/icons?i=git&amp;theme=light" width="36" height="36" alt="Git" title="Git" />
@@ -63,7 +63,7 @@ I worked on guest carts, promo codes, and checkout with Stripe and cash on deliv
   <img src="https://skillicons.dev/icons?i=figma&amp;theme=light" width="36" height="36" alt="Figma" title="Figma" />
 </p>
 
-### APIs and integrations
+### <img src="profile-art/stack-apis-and-integrations.svg" width="420" alt="APIs and integrations" />
 
 <p>
   <img src="https://cdn.simpleicons.org/stripe/635BFF" width="36" height="36" alt="Stripe" title="Stripe" />
@@ -71,7 +71,7 @@ I worked on guest carts, promo codes, and checkout with Stripe and cash on deliv
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="36" height="36" alt="Claude API" title="Claude API" />
 </p>
 
-### AI tools
+### <img src="profile-art/stack-ai-tools.svg" width="420" alt="AI tools" />
 
 <p>
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="36" height="36" alt="Claude" title="Claude" />
